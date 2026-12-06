@@ -1,0 +1,1 @@
+import{o as a}from"./c-6JXTN7IX.js";var t="#/consult/snapshot";function c(s,n={}){return Number(s)>0?`<a class="snpgo" href="${t}" data-snpgo="${n.at||""}"><i class="ic" data-i="eye" data-c="navy" data-s="22"></i><span class="t"><b>諮詢快照</b><span class="s">今日 <b class="num">${a(s)}</b> 場・諮詢單、上次繳交、上場紀錄</span></span><span class="gx">開啟 ›</span></a>`:""}export{c as a};
